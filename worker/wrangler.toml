@@ -1,0 +1,23 @@
+name = "bim-hub"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# --- KV: metadata de proyectos, actores y modelos ---
+# Crea el namespace con:  wrangler kv namespace create PROJECTS
+# y pega el id devuelto aquí:
+[[kv_namespaces]]
+binding = "PROJECTS"
+id = "REEMPLAZAR_CON_ID_DE_KV"
+
+# --- Variables NO secretas ---
+[vars]
+# (Los valores sensibles van como secrets, ver abajo)
+
+# ============================================================
+# SECRETS (no se ponen aquí; se cargan con wrangler secret put):
+#   wrangler secret put CF_ACCOUNT_ID          # ID de cuenta Cloudflare
+#   wrangler secret put CF_API_TOKEN           # token con permiso "R2 Storage: Edit"
+#   wrangler secret put R2_ACCESS_KEY_ID       # Access Key de R2 (S3 API)
+#   wrangler secret put R2_SECRET_ACCESS_KEY   # Secret Key de R2 (S3 API)
+#   wrangler secret put AUTH_TOKEN             # bearer que exigirá el Worker al frontend
+# ============================================================

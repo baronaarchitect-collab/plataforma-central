@@ -1,0 +1,14 @@
+{
+  "name": "bim-hub-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Worker de Cloudflare para la Plataforma Central de Life City: crea un bucket R2 por proyecto (CDE) y firma subidas de modelos IFC/LCD.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "kv:create": "wrangler kv namespace create PROJECTS"
+  },
+  "devDependencies": {
+    "wrangler": "^3.80.0"
+  }
+}

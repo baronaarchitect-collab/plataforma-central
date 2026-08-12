@@ -1,0 +1,12 @@
+# dependencias
+node_modules/
+worker/node_modules/
+
+# cloudflare
+worker/.wrangler/
+.dev.vars
+
+# temporales / OS
+*.log
+.DS_Store
+Thumbs.db
